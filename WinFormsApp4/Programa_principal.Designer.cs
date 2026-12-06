@@ -35,7 +35,6 @@ namespace WinFormsApp4
             menuSimulacio = new ToolStripMenuItem();
             menuCompanias = new ToolStripMenuItem();
             labelEstado = new Label();
-            buttonVistaAvanzada = new Button();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             //
@@ -93,26 +92,11 @@ namespace WinFormsApp4
             labelEstado.Size = new Size(610, 270);
             labelEstado.TabIndex = 1;
             //
-            // buttonVistaAvanzada
-            //
-            buttonVistaAvanzada.BackColor = Color.FromArgb(10, 25, 60);
-            buttonVistaAvanzada.FlatStyle = FlatStyle.Flat;
-            buttonVistaAvanzada.Font = new Font("Segoe UI", 12F, FontStyle.Bold);
-            buttonVistaAvanzada.ForeColor = Color.White;
-            buttonVistaAvanzada.Location = new Point(30, 335);
-            buttonVistaAvanzada.Name = "buttonVistaAvanzada";
-            buttonVistaAvanzada.Size = new Size(610, 55);
-            buttonVistaAvanzada.TabIndex = 2;
-            buttonVistaAvanzada.Text = "Vista Avançada Realista";
-            buttonVistaAvanzada.UseVisualStyleBackColor = false;
-            buttonVistaAvanzada.Click += buttonVistaAvanzada_Click;
-            //
             // Programa_principal
             //
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(667, 410);
-            Controls.Add(buttonVistaAvanzada);
+            ClientSize = new Size(667, 348);
             Controls.Add(labelEstado);
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
@@ -135,6 +119,5 @@ namespace WinFormsApp4
         private ToolStripMenuItem menuSimulacio;
         private ToolStripMenuItem menuCompanias;
         private Label labelEstado;
-        private Button buttonVistaAvanzada;
     }
 }
