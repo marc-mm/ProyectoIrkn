@@ -13,6 +13,7 @@ namespace WinFormsApp4
         public Datos_vuelo()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista de vols i la posició del vol que s'ha de mostrar. Cal cridar-la abans d'obrir la finestra.

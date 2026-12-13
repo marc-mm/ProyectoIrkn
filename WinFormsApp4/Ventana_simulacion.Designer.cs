@@ -64,7 +64,7 @@ namespace WinFormsApp4
             buttonMoure.Name = "buttonMoure";
             buttonMoure.Size = new Size(285, 45);
             buttonMoure.TabIndex = 1;
-            buttonMoure.Text = "Moure un cicle";
+            buttonMoure.Text = "⏭ Moure un cicle";
             buttonMoure.UseVisualStyleBackColor = true;
             buttonMoure.Click += buttonMoure_Click;
             //
@@ -74,7 +74,7 @@ namespace WinFormsApp4
             buttonDesfer.Name = "buttonDesfer";
             buttonDesfer.Size = new Size(285, 45);
             buttonDesfer.TabIndex = 2;
-            buttonDesfer.Text = "Desfer últim cicle";
+            buttonDesfer.Text = "↶ Desfer últim cicle";
             buttonDesfer.UseVisualStyleBackColor = true;
             buttonDesfer.Click += buttonDesfer_Click;
             //
@@ -84,7 +84,7 @@ namespace WinFormsApp4
             buttonIniciar.Name = "buttonIniciar";
             buttonIniciar.Size = new Size(285, 45);
             buttonIniciar.TabIndex = 3;
-            buttonIniciar.Text = "Iniciar automàtic";
+            buttonIniciar.Text = "▶ Iniciar automàtic";
             buttonIniciar.UseVisualStyleBackColor = true;
             buttonIniciar.Click += buttonIniciar_Click;
             //
@@ -94,7 +94,7 @@ namespace WinFormsApp4
             buttonAturar.Name = "buttonAturar";
             buttonAturar.Size = new Size(285, 45);
             buttonAturar.TabIndex = 4;
-            buttonAturar.Text = "Aturar";
+            buttonAturar.Text = "⏸ Aturar";
             buttonAturar.UseVisualStyleBackColor = true;
             buttonAturar.Click += buttonAturar_Click;
             //
@@ -104,7 +104,7 @@ namespace WinFormsApp4
             buttonReiniciar.Name = "buttonReiniciar";
             buttonReiniciar.Size = new Size(285, 45);
             buttonReiniciar.TabIndex = 5;
-            buttonReiniciar.Text = "Reiniciar";
+            buttonReiniciar.Text = "⟲ Reiniciar";
             buttonReiniciar.UseVisualStyleBackColor = true;
             buttonReiniciar.Click += buttonReiniciar_Click;
             //
@@ -114,7 +114,7 @@ namespace WinFormsApp4
             buttonGuardar.Name = "buttonGuardar";
             buttonGuardar.Size = new Size(285, 45);
             buttonGuardar.TabIndex = 6;
-            buttonGuardar.Text = "Guardar vols";
+            buttonGuardar.Text = "💾 Guardar vols";
             buttonGuardar.UseVisualStyleBackColor = true;
             buttonGuardar.Click += buttonGuardar_Click;
             //

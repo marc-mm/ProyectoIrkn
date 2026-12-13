@@ -199,7 +199,7 @@ namespace WinFormsApp4
             button1.Name = "button1";
             button1.Size = new Size(155, 50);
             button1.TabIndex = 15;
-            button1.Text = "Afegir";
+            button1.Text = "➕ Afegir";
             button1.UseVisualStyleBackColor = true;
             button1.Click += button1_Click;
             //
@@ -222,7 +222,7 @@ namespace WinFormsApp4
             buttonTancar.Name = "buttonTancar";
             buttonTancar.Size = new Size(155, 50);
             buttonTancar.TabIndex = 17;
-            buttonTancar.Text = "Tancar";
+            buttonTancar.Text = "✖ Tancar";
             buttonTancar.UseVisualStyleBackColor = true;
             buttonTancar.Click += buttonTancar_Click;
             //

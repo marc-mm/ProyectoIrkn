@@ -46,7 +46,7 @@ namespace WinFormsApp4
             labelTitulo.Name = "labelTitulo";
             labelTitulo.Size = new Size(230, 25);
             labelTitulo.TabIndex = 0;
-            labelTitulo.Text = "Deconflicting tool";
+            labelTitulo.Text = "✈ Deconflicting tool";
             //
             // labelUsuario
             //
@@ -87,7 +87,7 @@ namespace WinFormsApp4
             buttonEntrar.Name = "buttonEntrar";
             buttonEntrar.Size = new Size(120, 35);
             buttonEntrar.TabIndex = 5;
-            buttonEntrar.Text = "Entrar";
+            buttonEntrar.Text = "🔑 Entrar";
             buttonEntrar.UseVisualStyleBackColor = true;
             buttonEntrar.Click += buttonEntrar_Click;
             //
@@ -97,7 +97,7 @@ namespace WinFormsApp4
             buttonRegistrar.Name = "buttonRegistrar";
             buttonRegistrar.Size = new Size(120, 35);
             buttonRegistrar.TabIndex = 6;
-            buttonRegistrar.Text = "Registrar-me";
+            buttonRegistrar.Text = "👤 Registrar-me";
             buttonRegistrar.UseVisualStyleBackColor = true;
             buttonRegistrar.Click += buttonRegistrar_Click;
             //

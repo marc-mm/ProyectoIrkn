@@ -12,6 +12,7 @@ namespace WinFormsApp4
         public Inicio_sesion()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Retorna true si l'usuari ha iniciat sessió correctament.

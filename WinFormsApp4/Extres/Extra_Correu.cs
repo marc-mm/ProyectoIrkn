@@ -15,6 +15,7 @@ namespace WinFormsApp4
         public Extra_Correu()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista de vols. Cal cridar-la abans d'obrir la finestra.

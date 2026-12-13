@@ -14,14 +14,50 @@ namespace WinFormsApp4
         public Programa_principal(string usuario)
         {
             InitializeComponent();
+            Tema.Aplicar(this);
             this.usuario = usuario;
             MostrarEstado();
+            MostrarData();
         }
 
-        // Mostra a la finestra l'usuari, els vols carregats i els paràmetres de simulació.
+        // Escriu la data i l'hora actuals a dalt a la dreta.
+        private void MostrarData()
+        {
+            labelData.Text = DateTime.Now.ToString("dddd, d MMMM yyyy") + "\n" + DateTime.Now.ToString("HH:mm:ss");
+        }
+
+        // Cada segon actualitza el rellotge.
+        private void timerRellotge_Tick(object sender, EventArgs e)
+        {
+            MostrarData();
+        }
+
+        // Canvia entre mode fosc i mode clar i torna a pintar la finestra.
+        private void buttonMode_Click(object sender, EventArgs e)
+        {
+            Tema.CanviarMode();
+            Tema.Aplicar(this);
+            if (Tema.Fosc)
+            {
+                buttonMode.Text = "☀ Mode clar";
+                menuExtres.ForeColor = Color.LightSkyBlue;
+            }
+            else
+            {
+                buttonMode.Text = "🌙 Mode fosc";
+                menuExtres.ForeColor = Color.DarkBlue;
+            }
+        }
+
+        // Mostra a la finestra la salutació, els vols carregats i els paràmetres de simulació.
         private void MostrarEstado()
         {
-            string estado = "Usuari: " + usuario + "\n\n";
+            string salutacio = "Bona nit";
+            if (DateTime.Now.Hour >= 6 && DateTime.Now.Hour < 14)
+                salutacio = "Bon dia";
+            else if (DateTime.Now.Hour >= 14 && DateTime.Now.Hour < 21)
+                salutacio = "Bona tarda";
+            string estado = "👋 " + salutacio + ", " + usuario + "!\n\n";
             estado = estado + "Plans de vol carregats: " + vuelos.GetNumber() + "\n";
             if (distanciaSeguridad > 0)
                 estado = estado + "Distància de seguretat: " + distanciaSeguridad + "\nTemps de cicle: " + tiempoCiclo + "\n";

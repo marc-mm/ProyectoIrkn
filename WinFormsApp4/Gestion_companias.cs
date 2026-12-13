@@ -11,6 +11,7 @@ namespace WinFormsApp4
         public Gestion_companias()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         private void Gestion_companias_Load(object sender, EventArgs e)

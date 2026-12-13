@@ -12,6 +12,7 @@ namespace WinFormsApp4
         public Introducir_vuelos()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista de vols on s'afegiran els nous. Cal cridar-la abans d'obrir la finestra.

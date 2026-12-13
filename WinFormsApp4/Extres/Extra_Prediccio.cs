@@ -15,6 +15,7 @@ namespace WinFormsApp4
         public Extra_Prediccio()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista de vols i la distància de seguretat. Cal cridar-la abans d'obrir la finestra.
@@ -48,13 +49,13 @@ namespace WinFormsApp4
             if (prediccio.GetNumero() == 0)
             {
                 labelResum.Text = "Cap conflicte previst amb la distància de seguretat " + distanciaSeguridad;
-                labelResum.ForeColor = Color.Green;
+                labelResum.ForeColor = Tema.Correcte;
             }
             else
             {
                 labelResum.Text = prediccio.GetNumero() + " conflicte(s) previst(s). El primer comença al minut " +
                     prediccio.GetConflicte(0).GetMinutInici().ToString("0.0");
-                labelResum.ForeColor = Color.Red;
+                labelResum.ForeColor = Tema.Error;
             }
         }
 

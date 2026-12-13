@@ -107,7 +107,7 @@ namespace WinFormsApp4
             buttonTancar.Name = "buttonTancar";
             buttonTancar.Size = new Size(150, 40);
             buttonTancar.TabIndex = 7;
-            buttonTancar.Text = "Tancar";
+            buttonTancar.Text = "✖ Tancar";
             buttonTancar.UseVisualStyleBackColor = true;
             buttonTancar.Click += buttonTancar_Click;
             //

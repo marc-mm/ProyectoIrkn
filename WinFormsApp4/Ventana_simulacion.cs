@@ -18,6 +18,7 @@ namespace WinFormsApp4
         public Ventana_simulacion()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // pon_vuelos, pon_distancia i pon_ciclo reben les dades de la simulació abans d'obrir la finestra.
@@ -156,9 +157,9 @@ namespace WinFormsApp4
                 matriz.Rows[i].Cells[3].Value = actual.GetX().ToString("0.00");
                 matriz.Rows[i].Cells[4].Value = actual.GetY().ToString("0.00");
                 if (vuelos.EnConflicto(i, distanciaSeguridad))
-                    matriz.Rows[i].DefaultCellStyle.BackColor = Color.LightCoral;
+                    matriz.Rows[i].DefaultCellStyle.BackColor = Tema.FilaConflicte;
                 else
-                    matriz.Rows[i].DefaultCellStyle.BackColor = Color.White;
+                    matriz.Rows[i].DefaultCellStyle.BackColor = Tema.Fons;
                 i++;
             }
 
@@ -166,12 +167,12 @@ namespace WinFormsApp4
             if (conflictos == "")
             {
                 labelConflicte.Text = "Sense conflicte";
-                labelConflicte.ForeColor = Color.Green;
+                labelConflicte.ForeColor = Tema.Correcte;
             }
             else
             {
                 labelConflicte.Text = "CONFLICTE! " + conflictos;
-                labelConflicte.ForeColor = Color.Red;
+                labelConflicte.ForeColor = Tema.Error;
             }
 
             panel1.Invalidate();

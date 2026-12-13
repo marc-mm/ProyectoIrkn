@@ -16,6 +16,7 @@ namespace WinFormsApp4
         public Extra_CrearVol()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista on s'afegiran els vols (la del formulari principal). Cal cridar-la abans d'obrir la finestra.

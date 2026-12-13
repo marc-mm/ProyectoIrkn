@@ -73,7 +73,7 @@ namespace WinFormsApp4
             buttonAcceptar.Name = "buttonAcceptar";
             buttonAcceptar.Size = new Size(120, 35);
             buttonAcceptar.TabIndex = 4;
-            buttonAcceptar.Text = "Acceptar";
+            buttonAcceptar.Text = "✔ Acceptar";
             buttonAcceptar.UseVisualStyleBackColor = true;
             buttonAcceptar.Click += buttonAcceptar_Click;
             //

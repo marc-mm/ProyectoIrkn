@@ -22,6 +22,7 @@ namespace WinFormsApp4
         public Extra_Tempestes()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep els vols, la llista de tempestes (la del formulari principal, perquè no es perdin en tancar)
@@ -97,17 +98,17 @@ namespace WinFormsApp4
             if (tempestes.GetNumero() == 0)
             {
                 labelResultat.Text = "Encara no hi ha cap tempesta";
-                labelResultat.ForeColor = Color.Black;
+                labelResultat.ForeColor = Tema.Text;
             }
             else if (volsAfectats.Count == 0)
             {
                 labelResultat.Text = "Cap vol entrarà a cap tempesta";
-                labelResultat.ForeColor = Color.Green;
+                labelResultat.ForeColor = Tema.Correcte;
             }
             else
             {
                 labelResultat.Text = volsAfectats.Count + " vol(s) entraran en una tempesta";
-                labelResultat.ForeColor = Color.Red;
+                labelResultat.ForeColor = Tema.Error;
             }
             pictureMapa.Invalidate();
         }

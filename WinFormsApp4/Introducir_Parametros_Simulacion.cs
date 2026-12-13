@@ -9,6 +9,7 @@ namespace WinFormsApp4
         public Introducir_Parametros_Simulacion()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Retorna la distància de seguretat introduïda (0 si no s'ha acceptat).

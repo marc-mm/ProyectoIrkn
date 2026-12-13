@@ -22,6 +22,7 @@ namespace WinFormsApp4
         public Extra_Grafica()
         {
             InitializeComponent();
+            Tema.Aplicar(this);
         }
 
         // Rep la llista de vols i la distància de seguretat. Cal cridar-la abans d'obrir la finestra.
@@ -71,7 +72,7 @@ namespace WinFormsApp4
             if (a == b)
             {
                 labelResultat.Text = "Tria dos vols diferents";
-                labelResultat.ForeColor = Color.Black;
+                labelResultat.ForeColor = Tema.Text;
             }
             else
             {
@@ -82,12 +83,12 @@ namespace WinFormsApp4
                 if (c.HiHaConflicte())
                 {
                     labelResultat.Text = text + "CONFLICTE a partir del minut " + c.GetMinutInici().ToString("0.0");
-                    labelResultat.ForeColor = Color.Red;
+                    labelResultat.ForeColor = Tema.Error;
                 }
                 else
                 {
                     labelResultat.Text = text + "Sense conflicte";
-                    labelResultat.ForeColor = Color.Green;
+                    labelResultat.ForeColor = Tema.Correcte;
                 }
             }
             pictureGrafica.Invalidate();
