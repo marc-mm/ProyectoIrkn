@@ -106,5 +106,89 @@ namespace WinFormsApp4
             Gestion_companias F6 = new Gestion_companias();
             F6.ShowDialog();
         }
+
+        // =====================================================================
+        // FUNCIONALITATS EXTRA (menú "Eines avançades")
+        // Des d'aquí fins al final de la classe tot és codi de les funcionalitats extra.
+        // Les finestres i les classes de les funcionalitats extra són a les carpetes Extres.
+        // =====================================================================
+
+        // Tempestes posades a l'espai aeri (es guarden aquí perquè no es perdin en tancar la finestra)
+        ListaTempestes tempestes = new ListaTempestes();
+
+        // Retorna true si ja hi ha vols i dades de simulació. Si no, avisa l'usuari.
+        private bool DadesPreparades()
+        {
+            if (vuelos.GetNumber() == 0)
+            {
+                MessageBox.Show("Primer has de carregar o introduir plans de vol");
+                return false;
+            }
+            if (distanciaSeguridad <= 0 || tiempoCiclo <= 0)
+            {
+                MessageBox.Show("Primer has d'introduir la distància de seguretat i el temps de cicle");
+                return false;
+            }
+            return true;
+        }
+
+        // Obre la predicció de conflictes (quan començarà cada conflicte i on passarà).
+        private void menuExtraPrediccio_Click(object sender, EventArgs e)
+        {
+            if (!DadesPreparades())
+                return;
+            Extra_Prediccio F = new Extra_Prediccio();
+            F.pon_datos(vuelos, distanciaSeguridad);
+            F.ShowDialog();
+        }
+
+        // Obre la gràfica de la distància entre dos vols al llarg del temps (calen almenys dos vols).
+        private void menuExtraGrafica_Click(object sender, EventArgs e)
+        {
+            if (!DadesPreparades())
+                return;
+            if (vuelos.GetNumber() < 2)
+            {
+                MessageBox.Show("Per fer la gràfica calen almenys dos plans de vol");
+                return;
+            }
+            Extra_Grafica F = new Extra_Grafica();
+            F.pon_datos(vuelos, distanciaSeguridad);
+            F.ShowDialog();
+        }
+
+        // Obre la finestra de tempestes.
+        private void menuExtraTempestes_Click(object sender, EventArgs e)
+        {
+            if (!DadesPreparades())
+                return;
+            Extra_Tempestes F = new Extra_Tempestes();
+            F.pon_datos(vuelos, tempestes, distanciaSeguridad, tiempoCiclo);
+            F.ShowDialog();
+        }
+
+        // Obre la finestra per crear vols clicant al mapa i, en tancar-la, actualitza el nombre de vols.
+        private void menuExtraCrearVol_Click(object sender, EventArgs e)
+        {
+            Extra_CrearVol F = new Extra_CrearVol();
+            F.pon_vuelos(vuelos);
+            F.ShowDialog();
+            MostrarEstado();
+        }
+
+        // Obre la finestra per avisar per correu les companyies dels vols amb la velocitat canviada.
+        private void menuExtraCorreu_Click(object sender, EventArgs e)
+        {
+            if (!vuelos.HayCambiosVelocidad())
+            {
+                MessageBox.Show("Encara no s'ha canviat la velocitat de cap vol");
+                return;
+            }
+            Extra_Correu F = new Extra_Correu();
+            F.pon_vuelos(vuelos);
+            F.ShowDialog();
+        }
+
+        // ===================== FI FUNCIONALITATS EXTRA =====================
     }
 }

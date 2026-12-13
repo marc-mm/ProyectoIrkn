@@ -17,6 +17,16 @@
 	<Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
 
+  <!-- Funcionalitats extra (carpeta Extres) -->
+  <ItemGroup>
+	<Compile Include="Extres\AvisosCompanyies.cs" />
+	<Compile Include="Extres\ConflictePrevist.cs" />
+	<Compile Include="Extres\ListaTempestes.cs" />
+	<Compile Include="Extres\PrediccioConflictes.cs" />
+	<Compile Include="Extres\Tempesta.cs" />
+	<Compile Include="Extres\TrajectoriaPrevista.cs" />
+  </ItemGroup>
+
   <ItemGroup>
 	<PackageReference Include="System.Data.SQLite.Core" Version="1.0.119" />
   </ItemGroup>

@@ -34,6 +34,12 @@ namespace WinFormsApp4
             menuDades = new ToolStripMenuItem();
             menuSimulacio = new ToolStripMenuItem();
             menuCompanias = new ToolStripMenuItem();
+            menuExtres = new ToolStripMenuItem();
+            menuExtraPrediccio = new ToolStripMenuItem();
+            menuExtraGrafica = new ToolStripMenuItem();
+            menuExtraTempestes = new ToolStripMenuItem();
+            menuExtraCrearVol = new ToolStripMenuItem();
+            menuExtraCorreu = new ToolStripMenuItem();
             labelEstado = new Label();
             menuStrip1.SuspendLayout();
             SuspendLayout();
@@ -41,11 +47,11 @@ namespace WinFormsApp4
             // menuStrip1
             //
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { menuCargar, menuIntroducir, menuDades, menuSimulacio, menuCompanias });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { menuCargar, menuIntroducir, menuDades, menuSimulacio, menuCompanias, menuExtres });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new Padding(7, 3, 0, 3);
-            menuStrip1.Size = new Size(667, 30);
+            menuStrip1.Size = new Size(840, 30);
             menuStrip1.TabIndex = 0;
             menuStrip1.Text = "menuStrip1";
             //
@@ -84,6 +90,50 @@ namespace WinFormsApp4
             menuCompanias.Text = "Companyies";
             menuCompanias.Click += menuCompanias_Click;
             //
+            // menuExtres
+            //
+            menuExtres.DropDownItems.AddRange(new ToolStripItem[] { menuExtraPrediccio, menuExtraGrafica, menuExtraTempestes, menuExtraCrearVol, menuExtraCorreu });
+            menuExtres.Font = new Font("Segoe UI", 9F, FontStyle.Bold);
+            menuExtres.ForeColor = Color.DarkBlue;
+            menuExtres.Name = "menuExtres";
+            menuExtres.Size = new Size(140, 24);
+            menuExtres.Text = "Eines avançades";
+            //
+            // menuExtraPrediccio
+            //
+            menuExtraPrediccio.Name = "menuExtraPrediccio";
+            menuExtraPrediccio.Size = new Size(320, 26);
+            menuExtraPrediccio.Text = "Predicció de conflictes";
+            menuExtraPrediccio.Click += menuExtraPrediccio_Click;
+            //
+            // menuExtraGrafica
+            //
+            menuExtraGrafica.Name = "menuExtraGrafica";
+            menuExtraGrafica.Size = new Size(320, 26);
+            menuExtraGrafica.Text = "Gràfica distància-temps entre dos vols";
+            menuExtraGrafica.Click += menuExtraGrafica_Click;
+            //
+            // menuExtraTempestes
+            //
+            menuExtraTempestes.Name = "menuExtraTempestes";
+            menuExtraTempestes.Size = new Size(320, 26);
+            menuExtraTempestes.Text = "Tempestes";
+            menuExtraTempestes.Click += menuExtraTempestes_Click;
+            //
+            // menuExtraCrearVol
+            //
+            menuExtraCrearVol.Name = "menuExtraCrearVol";
+            menuExtraCrearVol.Size = new Size(320, 26);
+            menuExtraCrearVol.Text = "Crear vols clicant al mapa";
+            menuExtraCrearVol.Click += menuExtraCrearVol_Click;
+            //
+            // menuExtraCorreu
+            //
+            menuExtraCorreu.Name = "menuExtraCorreu";
+            menuExtraCorreu.Size = new Size(320, 26);
+            menuExtraCorreu.Text = "Avisar les companyies per correu";
+            menuExtraCorreu.Click += menuExtraCorreu_Click;
+            //
             // labelEstado
             //
             labelEstado.Font = new Font("Segoe UI", 11F);
@@ -96,7 +146,7 @@ namespace WinFormsApp4
             //
             AutoScaleDimensions = new SizeF(8F, 20F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(667, 348);
+            ClientSize = new Size(840, 348);
             Controls.Add(labelEstado);
             Controls.Add(menuStrip1);
             MainMenuStrip = menuStrip1;
@@ -118,6 +168,12 @@ namespace WinFormsApp4
         private ToolStripMenuItem menuDades;
         private ToolStripMenuItem menuSimulacio;
         private ToolStripMenuItem menuCompanias;
+        private ToolStripMenuItem menuExtres;
+        private ToolStripMenuItem menuExtraPrediccio;
+        private ToolStripMenuItem menuExtraGrafica;
+        private ToolStripMenuItem menuExtraTempestes;
+        private ToolStripMenuItem menuExtraCrearVol;
+        private ToolStripMenuItem menuExtraCorreu;
         private Label labelEstado;
     }
 }
